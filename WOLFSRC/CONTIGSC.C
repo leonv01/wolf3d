@@ -3,6 +3,8 @@
 #include "WL_DEF.H"
 #pragma hdrstop
 
+#include "stubs/dos.h"
+
 #define OP_RETF	0xcb
 
 /*
@@ -89,7 +91,7 @@ long SetupScaling (int maxscaleheight)
 		size = BuildCompScale (i*2,dest);
 		dest += size;
 
-		if ((byte huge *)dest-(byte huge *)scalermemory > MAXSCALERMEMORY)
+		if ((byte huge *)dest-(byte huge *)scalermemory > MAXSCALERMEMORY) // TODO: Where is this???
 			Quit ("Compiled scalars exceeded allocated space!");
 
 		if (i>=stepbytwo)

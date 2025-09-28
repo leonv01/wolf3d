@@ -1,7 +1,7 @@
 // ID_VL.C
 
-#include <dos.h>
-#include <alloc.h>
+#include "stubs/dos.h"
+#include <stubs/alloc.h>
 #include <mem.h>
 #include <string.h>
 #include "ID_HEAD.H"

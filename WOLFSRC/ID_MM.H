@@ -54,7 +54,7 @@
 #define	XMS_FREEUMB		0x11
 
 //==========================================================================
-
+#define _seg // POSSIBLE FIX: may work lol due to flat memory of linux/unix
 typedef void _seg * memptr;
 
 typedef struct

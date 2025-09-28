@@ -128,6 +128,7 @@ void 		MML_ClearBlock (void);
 
 boolean MML_CheckForXMS (void)
 {
+	/*
 	numUMBs = 0;
 
 asm {
@@ -139,6 +140,8 @@ asm {
 
 	return false;
 good:
+	return true;
+*/
 	return true;
 }
 
@@ -155,6 +158,7 @@ good:
 
 void MML_SetupXMS (void)
 {
+	/*
 	unsigned	base,size;
 
 asm	{
@@ -194,6 +198,7 @@ asm	{
 		goto getmemory;
 
 done:;
+	*/	
 }
 
 
@@ -207,6 +212,7 @@ done:;
 
 void MML_ShutdownXMS (void)
 {
+	/*
 	int	i;
 	unsigned	base;
 
@@ -218,6 +224,7 @@ asm	mov	ah,XMS_FREEUMB
 asm	mov	dx,[base]
 asm	call	[DWORD PTR XMSaddr]
 	}
+	*/
 }
 
 //==========================================================================
@@ -380,8 +387,8 @@ void MM_Startup (void)
 //
 // get all available far conventional memory segments
 //
-	length=farcoreleft();
-	start = farheap = farmalloc(length);
+	length=farcoreleft(); // TODO
+	start = farheap = farmalloc(length); // TODO
 	length -= 16-(FP_OFF(start)&15);
 	length -= SAVEFARHEAP;
 	seglength = length / 16;			// now in paragraphs
@@ -415,7 +422,7 @@ void MM_Shutdown (void)
   if (!mmstarted)
 	return;
 
-  farfree (farheap);
+  farfree (farheap); // TODO
   free (nearheap);
 //  MML_ShutdownXMS ();
 }
@@ -684,7 +691,7 @@ void MM_SortMem (void)
 			playing += STARTADLIBSOUNDS;
 			break;
 		}
-		MM_SetLock(&(memptr)audiosegs[playing],true);
+		MM_SetLock(&audiosegs[playing],true);
 	}
 
 
@@ -755,7 +762,7 @@ void MM_SortMem (void)
 		aftersort();
 
 	if (playing)
-		MM_SetLock(&(memptr)audiosegs[playing],false);
+		MM_SetLock(&audiosegs[playing],false);
 }
 
 

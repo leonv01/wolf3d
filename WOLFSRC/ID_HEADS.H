@@ -1,20 +1,20 @@
 // ID_GLOB.H
 
 
-#include <ALLOC.H>
-#include <CTYPE.H> // TODO: replace with ctype.h
-#include <DOS.H> // TODO
-#include <ERRNO.H> // TODO: replace with errno.h
-#include <FCNTL.H> // TODO: replace with fcntl.h
-#include <IO.H>	// TODO: 
-#include <MEM.H> // TODO: replace with stdlib.h
-#include <PROCESS.H> // TODO
-#include <STDIO.H> // TODO: replace with stdio.h
-#include <STDLIB.H> // TODO: replace with stdlib.h
-#include <STRING.H> // TODO: replace with string.h
-#include <SYS\STAT.H> // TODO: replace with sys/stat.h
-#include <VALUES.H> // TODO: repalce with values.h
-#include <DIR.H> // TODO
+#include "stubs/alloc.h"
+#include <ctype.h> // TODO: replace with ctype.h
+#include "stubs/dos.h" // TODO
+#include <errno.h> // TODO: replace with errno.h
+#include <fcntl.h> // TODO: replace with fcntl.h
+#include "stubs/io.h"	// TODO: 
+#include <stdlib.h> // TODO: replace with stdlib.h
+#include "stubs/process.h" // TODO
+#include <stdio.h> // TODO: replace with stdio.h
+#include <stdlib.h> // TODO: replace with stdlib.h
+#include <string.h> // TODO: replace with string.h
+#include <sys/stat.h> // TODO: replace with sys/stat.h
+#include <values.h> // TODO: repalce with values.h
+#include "stubs/dir.h" // TODO
 #define __ID_GLOB__
 #include "VERSION.H"
 

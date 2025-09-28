@@ -1,7 +1,7 @@
 // WL_DRAW.C
 
 #include "WL_DEF.H"
-#include <DOS.H>
+#include "stubs/dos.h"
 #pragma hdrstop
 
 //#define DEBUGWALLS

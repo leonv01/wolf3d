@@ -1,6 +1,8 @@
 // ID_CA.H
 //===========================================================================
 
+#include "stubs/glue.h"
+
 #define NUMMAPS		60
 #define MAPPLANES	2
 

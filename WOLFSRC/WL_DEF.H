@@ -4,8 +4,9 @@
 #define DAY		30
 
 #include "ID_HEADS.H"
-#include <MATH.H> // TODO: replace with math.h
-#include <VALUES> // TODO: replace with values.h
+#include "stubs/glue.h"
+#include <math.h> // TODO: replace with math.h
+#include <values.h> // TODO: replace with values.h
 
 #include "WL_MENU.H"
 

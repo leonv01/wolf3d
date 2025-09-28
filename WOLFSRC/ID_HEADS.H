@@ -2,19 +2,19 @@
 
 
 #include <ALLOC.H>
-#include <CTYPE.H>
-#include <DOS.H>
-#include <ERRNO.H>
-#include <FCNTL.H>
-#include <IO.H>
-#include <MEM.H>
-#include <PROCESS.H>
-#include <STDIO.H>
-#include <STDLIB.H>
-#include <STRING.H>
-#include <SYS\STAT.H>
-#include <VALUES.H>
-#include <DIR.H>
+#include <CTYPE.H> // TODO: replace with ctype.h
+#include <DOS.H> // TODO
+#include <ERRNO.H> // TODO: replace with errno.h
+#include <FCNTL.H> // TODO: replace with fcntl.h
+#include <IO.H>	// TODO: 
+#include <MEM.H> // TODO: replace with stdlib.h
+#include <PROCESS.H> // TODO
+#include <STDIO.H> // TODO: replace with stdio.h
+#include <STDLIB.H> // TODO: replace with stdlib.h
+#include <STRING.H> // TODO: replace with string.h
+#include <SYS\STAT.H> // TODO: replace with sys/stat.h
+#include <VALUES.H> // TODO: repalce with values.h
+#include <DIR.H> // TODO
 #define __ID_GLOB__
 #include "VERSION.H"
 

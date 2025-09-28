@@ -1,6 +1,6 @@
 // WL_MAIN.C
 
-#include <conio.h>
+#include <conio.h> // TODO: remove conio.h and replace with stdio.h
 #include "WL_DEF.H"
 #pragma hdrstop
 
@@ -1379,7 +1379,7 @@ void Quit (char *error)
 	else
 	if (!error || !(*error))
 	{
-		clrscr();
+		clrscr(); // TODO: remove conio.h dependency
 		#ifndef JAPAN
 		movedata ((unsigned)screen,7,0xb800,0,4000);
 		gotoxy(1,24);
